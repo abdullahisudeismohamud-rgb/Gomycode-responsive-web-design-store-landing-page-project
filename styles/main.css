@@ -1,0 +1,45 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 2.5rem 0;
+  margin-top: 3rem; /* space from content above */
+}
+
+.footer-icons {
+  display: flex;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-icons a {
+  font-size: 1.8rem;
+  color: inherit;
+  opacity: 0.7;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.footer-icons a:hover {
+  color: blue;
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+.footer-copy {
+  font-size: 0.9rem;
+  opacity: 0.6;
+  margin: 0;
+}
+
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-size: 18px;
+}
+
+.about-heading {
+  width: 100%;
+}/*# sourceMappingURL=main.css.map */
