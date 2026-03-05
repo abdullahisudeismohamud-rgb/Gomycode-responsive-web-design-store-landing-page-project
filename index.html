@@ -17,13 +17,13 @@
     />
   </head>
   <body>
-    <!-- wraapper -->
-    <main>
+    <!-- wrapper -->
+    <main class="wrapper">
       <!-- header -->
       <header>
         <!-- main navigation -->
-        <nav class="navbar navbar-expand-lg navbar-light bg-light">
-          <a class="navbar-brand" href="#"></a>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light pb-4 bg-dark ">
+          <a class="navbar-brand " href="#"></a>
           <button
             class="navbar-toggler"
             type="button"
@@ -40,7 +40,7 @@
               class="navbar-nav mr-auto my-2 my-lg-0 navbar-nav-scroll"
               style="max-height: 100px"
             >
-              <li class="nav-item">
+              <li class="nav-item ">
                 <a class="nav-link" href="#"
                   >Home <span class="sr-only">(current)</span></a
                 >
@@ -70,7 +70,10 @@
         </nav>
         <!-- heroes image -->
         <!-- heroes section -->
-         <div class="heroes-image"><img src="/media/bootstrap-projevt-hero.png" alt="heroes-image"></div>
+         <section class="heroes-section">
+          <img src="/media/bootstrap-projevt-hero.png" alt="heroes-image" width="100%" >
+
+        </section>
         <!-- <section class="heroes-section">
           <div
             class="jumbotron d-flex flex-column justify-content-center align-items-center"
@@ -83,9 +86,9 @@
         </section>
       </header>
       <!-- product section -->
-      <section>
-        <!-- imagr cards -->
-        <div class="card" style="width: 18rem">
+      <section class=" image-container products-grid d-flex justify-content-between">
+        <!-- image cards -->
+        <div class="card" >
           <img
             src="/media/cardimage1-bootstrap-project.jpg"
             class="card-img-top"
@@ -104,7 +107,7 @@
             <a href="#" class="btn btn-primary">Shop Now</a>
           </div>
         </div>
-        <div class="card" style="width: 18rem">
+        <div class="card" >
           <img
             src="/media/cardimage2-bootstrap-project.jpg"
             class="card-img-top"
@@ -122,7 +125,7 @@
             <a href="#" class="btn btn-primary">Shop Now</a>
           </div>
         </div>
-        <div class="card" style="width: 18rem">
+        <div class="card" >
           <img
             src="/media/cardimage3-bootstrap-project.png"
             class="card-img-top"
@@ -139,7 +142,7 @@
             <a href="#" class="btn btn-primary">Shop Now</a>
           </div>
         </div>
-        <div class="card" style="width: 18rem">
+        <div class="card" >
           <img
             src="/media/cardimage4-bootstrap-project.jpg"
             class="card-img-top"

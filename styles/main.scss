@@ -1,8 +1,70 @@
-.heroes-image {
-  
-  .heroes-image > div {}
-
+// resets
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  border: 0;
 }
+
+// body
+body {
+  font-size: 16px;
+}
+
+// wrapper
+.wrapper {
+  margin: 2rem;
+  max-width: 1200px;
+  margin-inline: auto;
+  background-color: red;
+}
+
+// navbar
+
+.nav-item {
+  color: #fff;
+}
+
+.heroes-section {
+  width: 100%;
+  // margin: 1rem 1rem 2rem 1rem ;
+}
+
+.heroes-section img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+// image-container
+
+
+.image-container {
+  width: 100%;
+  height: auto;
+
+  .card {
+    width: 24%;
+    img {
+      height: 40%;
+    }
+  }
+  .card-body {
+    height: 100%;
+
+    .card-title {
+      padding: 1rem;
+      text-decoration: underline;
+    }
+    .card-text {
+      height: 70%;
+      font-size: 17px;
+      font-weight: 500;
+      color: rgb(83, 83, 42);
+    }
+  }
+}
+
 .footer {
   display: flex;
   flex-direction: column;
@@ -51,4 +113,115 @@
 }
 .about-heading {
   width: 100%;
+}
+
+// /* media queries start */
+// @media screen and (min-width: 360px) {
+//   .products-grid {
+//     display: flex;
+//     grid-template-columns: 1fr;
+//     gap: 20px;
+//   }
+// }
+
+// /* mobile */
+// @media screen and (min-width: 480px) {
+//   .products-grid {
+//     grid-template-columns: 1fr 1fr;
+//   }
+// }
+
+// /* tablet */
+// @media screen and (min-width: 768px) {
+//   .products-grid {
+//     grid-template-columns: 1fr 1fr;
+//   }
+// }
+
+// /* laptop */
+// @media screen and (min-width: 1024px) {
+//   .products-grid {
+//     grid-template-columns: repeat(3, 1fr);
+//   }
+// }
+
+// /* desktop */
+// @media screen and (min-width: 1200px) {
+//   .products-grid {
+//     grid-template-columns: repeat(4, 1fr);
+//   }
+// }
+/* media queries start */
+@media screen and (min-width: 360px) {
+
+.image-container{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.image-container .card{
+width:100%;
+}
+
+}
+
+/* mobile */
+@media screen and (min-width: 480px) {
+
+.image-container{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.image-container .card{
+width:48%;
+}
+
+}
+
+/* tablet */
+@media screen and (min-width: 768px) {
+
+.image-container{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.image-container .card{
+width:48%;
+}
+
+}
+
+/* laptop */
+@media screen and (min-width: 1024px) {
+
+.image-container{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.image-container .card{
+width:48%;
+}
+
+}
+
+/* desktop */
+@media screen and (min-width: 1100px) {
+
+.image-container{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.image-container .card{
+width:20%;
+}
+
 }
